@@ -7,7 +7,7 @@ A working manual for getting found by people, search engines and AI assistants. 
 ## What is inside
 
 - The whole book in 60 seconds
-- The four-pillar model: indexed money pages, third-party links and mentions, live top-three teardowns, and AI and agent readability
+- The four-pillar model: indexed money pages, third-party links and mentions, live top-20 teardowns (scored on the top 5), and AI and agent readability
 - A bottleneck finder that maps what you see to the first move
 - 12 must-dos, each with a "Done when" test, plus the five-gate directory test
 - 9 traps and what to do instead

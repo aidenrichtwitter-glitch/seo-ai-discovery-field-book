@@ -5,7 +5,7 @@
 ## The whole book in 60 seconds
 
 1. Get three to five money pages indexed, readable and strong. A money page is where someone can buy, book, sign up or install.
-2. Before writing, open the live top three results. Match their format, then beat them on something checkable.
+2. Before writing, pull and inspect the live top 20 results (pages 1–2) for each head term, not just the top 5. Match the format that wins in the top 5, then beat it on something checkable. Grade real visibility on the top 5, and use positions 6–20 as a radar for rising challengers, new formats and early movement.
 3. Ship comparison pages and one useful asset before general blog posts.
 4. Earn a place on the independent pages that AI answers already cite.
 5. Say the same facts everywhere, and prove the first run works on a clean machine.
@@ -37,7 +37,7 @@ This is a way to think, not a measured formula. The multiplication is the point:
 |---|---|---|
 | **1. Money pages and live indexing** | Can search engines find, read and index the pages that make you money? | URL Inspection status, impressions, clicks and position for each money page |
 | **2. Third-party links and mentions** | Does anyone you do not control vouch for you? | Independent referring domains and named mentions, counted separately from your own profiles |
-| **3. Live top-three teardowns** | Does your page beat what already wins this search? | A dated note on format, sections, proof and gaps for the live #1 to #3 |
+| **3. Live top-20 teardowns** | Does your page beat what already wins this search, and who is rising behind the leaders? | A dated note on the live top 20 (pages 1–2): format, sections, proof, gaps, rising challengers and format shifts. Grade real visibility on the top 5. |
 | **4. AI and agent readability** | Can a machine extract, trust and act on your facts? | Facts in raw HTML, one consistent story everywhere, and a first run that works |
 
 **Operating rule:** write down the state of all four pillars before each month's work. Put most of the effort into the weakest one.
@@ -47,8 +47,8 @@ This is a way to think, not a measured formula. The multiplication is the point:
 | What you see | What it usually means | First move |
 |---|---|---|
 | **Money pages are not indexed** | Nothing else can work yet. Usually the page is hard to reach, too similar to another page, or too thin to be worth storing. | Link to it from pages that are already indexed, give it something no sibling page has, put it in the sitemap, then request indexing once. |
-| **Indexed, but no impressions** | Google has the page and does not see it as an answer to anything people search. | Pick one real query, tear down its live top three, and rebuild the page in the format that wins. |
-| **Impressions, stuck at #4 to #20** | You are relevant but not the best answer. This is the cheapest traffic you will ever win. | Run Law 6: answer first, add the one missing section, add three internal links. |
+| **Indexed, but no impressions** | Google has the page and does not see it as an answer to anything people search. | Pick one real query, tear down its live top 20 (pages 1–2), and rebuild the page in the format that wins in the top 5. |
+| **Impressions, stuck at #4 to #20** | You are relevant but not the best answer. This is the cheapest traffic you will ever win. Positions 6–20 are a leading-indicator radar; the scoring bar for real visibility is the top 5. | Run Law 6: answer first, add the one missing section, add three internal links. Watch the climb through #6 to #20, and count the win when the page reaches the top 5. |
 | **Top five, but few clicks** | The result is seen and skipped. The title may be weak, or an AI answer or ad may be taking the click. | Look at the live results page first. If the title is the problem, change only the title. |
 | **Two of your pages swap places** | They compete for the same intent, so neither builds strength. | Choose one owner page. Merge and redirect the other, or point it at a different intent. |
 | **You rank, but AI answers skip you** | The answer is built from other pages. Often those are roundups, reviews and videos that never mention you. | List every source the answer cites. Those pages are your outreach list. |
@@ -114,7 +114,8 @@ Near-copies split your strength. Template pages with only a swapped word can als
 A page at #4 to #20 has passed the hardest test. A small fix there often beats a new article.
 
 - In Search Console, sort by impressions. Pull pages at #4 to #20, and high-impression queries with low CTR.
-- For position: answer in the first two sentences, add the one section the top three share, and add three descriptive links from indexed pages.
+- For position: answer in the first two sentences, add the one section the top five share, and add three descriptive links from indexed pages.
+- Track movement across the top 20. A climb from #18 to #11 to #7 is momentum worth keeping, but grade real visibility on the top 5, where most clicks and AI citations come from.
 - For CTR: rewrite only the `<title>`. Primary keyword first, reason to click second, brand last.
 - Stop after two rounds without movement. The gap is probably authority or intent.
 
@@ -122,13 +123,15 @@ A page at #4 to #20 has passed the hardest test. A small fix there often beats a
 
 ### Law 7. Match the winning format, then beat it
 
-Page one tells you what searchers want. A long guide rarely wins a search where the results are calculators.
+Pages 1–2 tell you what searchers want and who is about to challenge the leaders. A long guide rarely wins a search where the results are calculators.
 
-- Open the live top three and name the format: calculator, table, guide, category, video or tool.
-- Write down what they share, what they prove and what they all miss.
+- **Audit the top 20 (pages 1–2).** Always pull and inspect the top 20 results for each head term, not just the top 5. Auditing only the top 5 underfits to legacy giants and misses rising challengers, emerging content formats, and your own pages climbing from #18 → #11 → #7.
+- **Keep the top 5 as the scoring bar.** Still grade real visibility and win rates on the top 5, where the vast majority of clicks and AI citations come from. Use positions 6–20 as your leading-indicator radar for momentum and format shifts.
+- Name the format that wins in the top 5: calculator, table, guide, category, video or tool. Note any different format appearing in positions 6–20.
+- Write down what the leaders share, what they prove and what they all miss.
 - Build in the same format and fill the gap with something checkable.
 
-**Done when:** every target page has a dated top-three teardown and uses the winning format.
+**Done when:** every target page has a dated top-20 teardown, uses the format that wins in the top 5, and records where your own page sits across positions 1–20.
 
 ### Law 8. Ship comparisons before blog posts, then film them
 
@@ -199,7 +202,7 @@ Submit only when all five are true:
 | **Over-investing in `llms.txt`** | Google says it ignores the file. It is fine to have for tools that read it, but it cannot make up for a missing index entry, unreadable HTML or no reputation. | Spend five minutes, keep it accurate and go back to Laws 2, 3 and 11. |
 | **Paid-only directories and badge swaps** | Google names low-quality directory links and links bought for ranking as link spam. A required homepage badge also spends your best page on someone else. | Use the five-gate test. Pay only when you want the audience, and never for the link. |
 | **Dropping links from new accounts** | New account, link, product name: that is what spam looks like. The post is removed and the account may go with it. | Answer questions for weeks without linking. Disclose your role when you do mention the product. |
-| **Publishing 100 thin pages first** | Volume feels like progress while the pages that earn money stay unindexed. | Freeze new posts until the money pages are indexed and stronger than the live top three on at least one point. |
+| **Publishing 100 thin pages first** | Volume feels like progress while the pages that earn money stay unindexed. | Freeze new posts until the money pages are indexed and stronger than the live top five on at least one point. Audit the top 20 first, so a rising challenger or a new format is not missed. |
 | **Scraping AI answers without a browser** | Login walls and bot checks return nothing, and nothing looks exactly like "not mentioned". | Use a real browser or a dedicated tracker. Log failed captures as missing, never as zero. |
 | **Changing title, H1, URL and copy together** | If clicks move, you will not know why, and you cannot repeat it. | Change one element on one page. Hold the rest until the window closes. |
 | **Calling the result early** | A good Tuesday is not a finding, and neither is a famous blogger's correlation. | Wait four weeks for page edits and six for new assets. Extend the window if impressions are low. |
@@ -289,7 +292,7 @@ Thirty days is enough to build the system and start the tests. It is not enough 
 
 ### Week 2: Teardowns and linkable assets
 
-- [ ] **Tear down 3 buyer searches.** Format, shared sections and gaps noted for the live top three.
+- [ ] **Tear down 3 buyer searches.** For each, pull the live top 20 (pages 1–2). Note format, shared sections, gaps, rising challengers and any format shift in positions 6–20. Score your own visibility against the top 5.
 - [ ] **Upgrade one money page.** It matches the winning format and fills one gap.
 - [ ] **Publish one alternative page.** Rival facts dated and sourced.
 - [ ] **Publish one X vs Y page.** It says when to choose each option.
@@ -307,7 +310,7 @@ Thirty days is enough to build the system and start the tests. It is not enough 
 
 ### Week 4: Measurement, pushes and review
 
-- [ ] **Mine Search Console.** Near-top pages, low-CTR queries and overlaps listed.
+- [ ] **Mine Search Console.** Near-top pages, low-CTR queries and overlaps listed. Record each target page's place in the top 20, and score a win only when it reaches the top 5.
 - [ ] **Push up to 3 near-top pages.** One missing section and 3 internal links each.
 - [ ] **Start one title test.** Only the title changed, on a page outside the push.
 - [ ] **Repeat the AI answer panel.** Same questions, same method, compared with week 1.
@@ -316,7 +319,7 @@ Thirty days is enough to build the system and start the tests. It is not enough 
 
 **New site with no search data?** Skip the near-top push and the title test. Put that time into a second money page and more pitches to cited roundups.
 
-**After day 30:** check indexing and broken links weekly. Repeat the AI panel, clean-machine test and fact ledger monthly. Redo teardowns whenever a target page stalls.
+**After day 30:** check indexing and broken links weekly. Repeat the AI panel, clean-machine test and fact ledger monthly. Redo the top-20 teardowns whenever a target page stalls, and keep scoring visibility on the top 5.
 
 ## 7. Readiness scorecard
 
@@ -328,7 +331,7 @@ Score one point for each statement that is true today.
 - [ ] One fact ledger exists and every public surface agrees with it *(Clarity, Law 4)*
 - [ ] Each target intent has exactly one owner page *(Relevance, Law 5)*
 - [ ] The three closest pages have been improved and have a re-check date *(Relevance, Law 6)*
-- [ ] Every target page has a dated top-three teardown and uses the winning format *(Relevance, Law 7)*
+- [ ] Every target page has a dated top-20 teardown (pages 1–2), uses the format that wins in the top 5, and is scored on top-5 visibility *(Relevance, Law 7)*
 - [ ] One alternative page, one versus page and one matching video are live *(Relevance, Law 8)*
 - [ ] Each key page gives its answer and a linked proof within two paragraphs *(Clarity, Law 9)*
 - [ ] One citable asset is live with sources, a date and downloadable data *(Authority, Law 10)*
@@ -406,18 +409,24 @@ Conflicts found:
 Fix owner and date:
 ```
 
-### Top-three teardown
+### Top-20 teardown (score on the top 5)
 
 ```text
 Search and date checked:
 Intent (one sentence):
-Winning format: calculator / table / guide / category / video / tool
-#1, #2, #3 (URLs):
-Sections all three share:
+Audit scope: live top 20, pages 1-2 (not only the top 5)
+Winning format in the top 5: calculator / table / guide / category / video / tool
+Top 5 (URLs, #1 to #5):
+Positions 6-20 (URLs):
+Rising challengers in #6 to #20:
+Emerging formats in #6 to #20:
+Our position now, and at the last check (for example #18 -> #11 -> #7):
+Sections the top 5 share:
 Proof they show:
-What all three miss:
+What the top 5 miss:
 AI answer shown? Pages it cites:
 Our owner page:
+Top-5 score (in the top 5? yes / no):
 The one gap we will fill:
 ```
 
