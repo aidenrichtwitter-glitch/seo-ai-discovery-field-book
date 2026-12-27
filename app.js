@@ -66,7 +66,7 @@
         if (en.isIntersecting) {
           tocLinks.forEach(function (a) { a.classList.remove("active"); a.removeAttribute("aria-current"); });
           var a = byId[en.target.id];
-          if (a) { a.classList.add("active"); a.setAttribute("aria-current", "true"); if (a.scrollIntoView && window.innerWidth <= 960) a.scrollIntoView({ block: "nearest", inline: "nearest" }); }
+          if (a) { a.classList.add("active"); a.setAttribute("aria-current", "true"); if (window.innerWidth <= 960) { var ol = a.parentElement.parentElement; if (ol && ol.scrollWidth > ol.clientWidth) { var target = a.offsetLeft - (ol.clientWidth - a.offsetWidth) / 2; ol.scrollLeft = Math.max(0, target); } } }
         }
       });
     }, { rootMargin: "-80px 0px -70% 0px", threshold: 0 });
